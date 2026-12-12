@@ -362,7 +362,7 @@
         tr.innerHTML =
           '<td class="variant-pills">' + esc(quantity(variant)) + '</td>' +
           '<td class="variant-strength">' + esc(strength(variant)) + '</td>' +
-          '<td class="variant-price">' + (oldPrice ? '<span class="old-price">' + esc(oldPrice) + '</span>' : '') + esc(text(price)) + '</td>' +
+          '<td class="variant-price">' + (oldPrice ? '<span class="old-price" style="color:red; text-decoration:line-through;">' + esc(oldPrice) + '</span> ' : '') + esc(text(price)) + '</td>' +
           '<td>' + esc(text(variant.price_per_pill)) + '</td>' +
           '<td><button type="button" class="buy-variant" data-variant-key="' + esc(key) + '">BUY</button></td>';
         tbody.appendChild(tr);

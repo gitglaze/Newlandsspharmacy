@@ -1,111 +1,332 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Newlandss Pharmacy Index</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Lora:wght@600;700&family=Caveat:wght@600&display=swap">
-<script src="./assets/js/snowfall.js"></script>
-<link rel="stylesheet" href="./assets/css/snowfall.css" />
-<link rel="stylesheet" href="./assets/css/index.css">
-<link rel="stylesheet" href="./assets/css/root.css">
-<link rel="stylesheet" href="./assets/css/account-nav.css">
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.500"/><path d="m20 20-4.200-4.200"/></symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
-    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
-    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.400l2 10.200a1.600 1.600 0 0 0 1.600 1.300h7.600a1.600 1.600 0 0 0 1.600-1.200L19.800 8H6.200"/><circle cx="9.500" cy="19.200" r="1.300"/><circle cx="16.500" cy="19.200" r="1.300"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></symbol>
-    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.500s-7.500-4.600-7.500-10.200A4.300 4.300 0 0 1 12 7.600a4.300 4.300 0 0 1 7.500 2.700c0 5.600-7.500 10.200-7.500 10.200Z"/></symbol>
-    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 5.800v5.400c0 4.600 3 8 7 9.800 4-1.800 7-5.200 7-9.800V5.800L12 3Z"/><path d="m8.800 12 2.400 2.400 4.200-4.600"/></symbol>
-    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2.500 6.500h11v9h-11zM13.500 9.500h4l3 3v3h-7"/><circle cx="7" cy="17.500" r="1.800"/><circle cx="17" cy="17.500" r="1.800"/><path d="M1 9h2.500M1 12h2"/></symbol>
-    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.500" width="14" height="9.500" rx="2"/><path d="M8.500 10.500V8a3.500 3.500 0 0 1 7 0v2.500"/></symbol>
-    <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 7 4.500 11.500 9 16"/><path d="M4.500 11.500H15a4.500 4.500 0 0 1 0 9h-3"/></symbol>
-    <symbol id="i-headset" viewBox="0 0 24 24"><path d="M4.500 14v-2a7.500 7.500 0 0 1 15 0v2"/><rect x="3" y="13" width="3.500" height="6" rx="1.500"/><rect x="17.500" y="13" width="3.500" height="6" rx="1.500"/><path d="M19.500 19c0 1.500-2 2.500-5 2.500"/></symbol>
-    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.500h16v10.500H10.500L6 20v-4H4z"/><path d="M8 10.800h.01M12 10.800h.01M16 10.800h.01" stroke-width="2.600"/></symbol>
-    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 3.500a8.500 8.500 0 0 0-7.300 12.800L3.500 20.500l4.300-1.100A8.500 8.500 0 1 0 12 3.500Z"/><path d="M9 9.500c.3 2.600 2.900 5.200 5.500 5.500l1.200-1.500-2-1-1 .8a4.300 4.300 0 0 1-1.800-1.800l.8-1-1-2Z"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3.500 10 12 3.500 20.500 10v9.500a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1Z"/><path d="m4 10.500 8 6 8-6"/></symbol>
-    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M12 7v5.500l3.500 2"/></symbol>
-    <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
-    <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 10.500 13.500M21 3l-6.500 18-4-7.500L3 9.500 21 3Z"/></symbol>
-    <symbol id="i-call" viewBox="0 0 24 24"><path d="M7 3.5h3l1.5 4-2.2 1.8a15 15 0 0 0 5.4 5.4l1.8-2.2 4 1.5v3a2 2 0 0 1-2.2 2A15.5 15.5 0 0 1 5 5.7a2 2 0 0 1 2-2.2Z"/></symbol>
-    <symbol id="i-email" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
-    <symbol id="i-whatsapp" viewBox="0 0 24 24"> <path  d="M12 22.2C10.85 22.2 10.15 22.05 9.2 21.75L6 23L6.3 19.1C3.1 17.3 1.5 14.9 1.5 12C1.5 6.2 6.2 1.5 12 1.5S22.5 6.2 22.5 12 17.8 22.2 12 22.2Z" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(0.5 0) scale(0.96)"/><path  d="M 6.014 8.006 C 6.128 7.102 7.303 5.874 8.235 6.01 C 9.141 6.181 9.859 7.743 10.264 8.445 C 10.55 8.954 10.364 9.47 10.097 9.688 C 9.736 9.979 9.171 10.38 9.289 10.783 C 9.5 11.5 12 14 13.23 14.711 C 13.695 14.98 14.033 14.27 14.321 13.907 C 14.53 13.627 15.047 13.46 15.555 13.736 C 16.314 14.178 17.029 14.692 17.69 15.27 C 18.02 15.546 18.098 15.954 17.869 16.385 C 17.466 17.144 16.3 18.146 15.454 17.942 C 13.976 17.587 8 15.27 6.08 8.558 C 5.972 8.24 6 8.12 6.014 8.006 Z"
-              transform="translate(1.8 1.8) scale(0.85)"/> </symbol>
-  </defs>
-</svg>
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        box-sizing: border-box;
+        padding-top: env(safe-area-inset-top, 0px);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+      html {
+        scroll-padding-top: env(safe-area-inset-top, 0px);
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        font:
+          14px -apple-system,
+          BlinkMacSystemFont,
+          sans-serif;
+        background: #fff;
+        color: #000;
+      }
+      img {
+        max-width: 100%;
+      }
+      [hidden]:not([hidden="until-found" i]) {
+        display: none !important;
+      }
+    </style>
+  </head>
+  <body>
+    <title>Newlandss Pharmacy Index</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Lora:wght@600;700&family=Caveat:wght@600&display=swap"
+    />
+    <script src="./assets/js/snowfall.js"></script>
+    <link rel="stylesheet" href="./assets/css/snowfall.css" />
+    <link rel="stylesheet" href="./assets/css/index.css" />
+    <link rel="stylesheet" href="./assets/css/root.css" />
+    <link rel="stylesheet" href="./assets/css/account-nav.css" />
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <symbol id="i-search" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="6.500" />
+          <path d="m20 20-4.200-4.200" />
+        </symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24">
+          <path d="M4 12h16M14 6l6 6-6 6" />
+        </symbol>
+        <symbol id="i-plus" viewBox="0 0 24 24">
+          <path d="M12 5v14M5 12h14" />
+        </symbol>
+        <symbol id="i-cart" viewBox="0 0 24 24">
+          <path
+            d="M3 4h2.400l2 10.200a1.600 1.600 0 0 0 1.600 1.300h7.600a1.600 1.600 0 0 0 1.600-1.200L19.800 8H6.200"
+          />
+          <circle cx="9.500" cy="19.200" r="1.300" />
+          <circle cx="16.500" cy="19.200" r="1.300" />
+        </symbol>
+        <symbol id="i-check" viewBox="0 0 24 24">
+          <path d="m5 12.500 4.500 4.500L19 7.500" />
+        </symbol>
+        <symbol id="i-heart" viewBox="0 0 24 24">
+          <path
+            d="M12 20.500s-7.500-4.600-7.500-10.200A4.300 4.300 0 0 1 12 7.600a4.300 4.300 0 0 1 7.500 2.700c0 5.600-7.500 10.200-7.500 10.200Z"
+          />
+        </symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24">
+          <path
+            d="M12 3 5 5.800v5.400c0 4.600 3 8 7 9.800 4-1.800 7-5.200 7-9.800V5.800L12 3Z"
+          />
+          <path d="m8.800 12 2.400 2.400 4.200-4.600" />
+        </symbol>
+        <symbol id="i-truck" viewBox="0 0 24 24">
+          <path d="M2.500 6.500h11v9h-11zM13.500 9.500h4l3 3v3h-7" />
+          <circle cx="7" cy="17.500" r="1.800" />
+          <circle cx="17" cy="17.500" r="1.800" />
+          <path d="M1 9h2.500M1 12h2" />
+        </symbol>
+        <symbol id="i-lock" viewBox="0 0 24 24">
+          <rect x="5" y="10.500" width="14" height="9.500" rx="2" />
+          <path d="M8.500 10.500V8a3.500 3.500 0 0 1 7 0v2.500" />
+        </symbol>
+        <symbol id="i-undo" viewBox="0 0 24 24">
+          <path d="M9 7 4.500 11.500 9 16" />
+          <path d="M4.500 11.500H15a4.500 4.500 0 0 1 0 9h-3" />
+        </symbol>
+        <symbol id="i-headset" viewBox="0 0 24 24">
+          <path d="M4.500 14v-2a7.500 7.500 0 0 1 15 0v2" />
+          <rect x="3" y="13" width="3.500" height="6" rx="1.500" />
+          <rect x="17.500" y="13" width="3.500" height="6" rx="1.500" />
+          <path d="M19.500 19c0 1.500-2 2.500-5 2.500" />
+        </symbol>
+        <symbol id="i-chat" viewBox="0 0 24 24">
+          <path d="M4 5.500h16v10.500H10.500L6 20v-4H4z" />
+          <path
+            d="M8 10.800h.01M12 10.800h.01M16 10.800h.01"
+            stroke-width="2.600"
+          />
+        </symbol>
+        <symbol id="i-wa" viewBox="0 0 24 24">
+          <path
+            d="M12 3.500a8.500 8.500 0 0 0-7.300 12.800L3.500 20.500l4.300-1.100A8.500 8.500 0 1 0 12 3.500Z"
+          />
+          <path
+            d="M9 9.500c.3 2.600 2.900 5.200 5.500 5.500l1.200-1.500-2-1-1 .8a4.300 4.300 0 0 1-1.800-1.800l.8-1-1-2Z"
+          />
+        </symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24">
+          <path
+            d="M3.500 10 12 3.500 20.500 10v9.500a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1Z"
+          />
+          <path d="m4 10.500 8 6 8-6" />
+        </symbol>
+        <symbol id="i-clock" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="8.500" />
+          <path d="M12 7v5.500l3.500 2" />
+        </symbol>
+        <symbol id="i-x" viewBox="0 0 24 24">
+          <path d="m6 6 12 12M18 6 6 18" />
+        </symbol>
+        <symbol id="i-send" viewBox="0 0 24 24">
+          <path d="M21 3 10.500 13.500M21 3l-6.500 18-4-7.500L3 9.500 21 3Z" />
+        </symbol>
+        <symbol id="i-call" viewBox="0 0 24 24">
+          <path
+            d="M7 3.5h3l1.5 4-2.2 1.8a15 15 0 0 0 5.4 5.4l1.8-2.2 4 1.5v3a2 2 0 0 1-2.2 2A15.5 15.5 0 0 1 5 5.7a2 2 0 0 1 2-2.2Z"
+          />
+        </symbol>
+        <symbol id="i-email" viewBox="0 0 24 24">
+          <rect x="3" y="5" width="18" height="14" rx="2" />
+          <path d="m3.5 7 8.5 6 8.5-6" />
+        </symbol>
+        <symbol id="i-whatsapp" viewBox="0 0 24 24">
+          <path
+            d="M12 22.2C10.85 22.2 10.15 22.05 9.2 21.75L6 23L6.3 19.1C3.1 17.3 1.5 14.9 1.5 12C1.5 6.2 6.2 1.5 12 1.5S22.5 6.2 22.5 12 17.8 22.2 12 22.2Z"
+            stroke="currentColor"
+            stroke-width="1.35"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            fill="none"
+            transform="translate(0.5 0) scale(0.96)"
+          />
+          <path
+            d="M 6.014 8.006 C 6.128 7.102 7.303 5.874 8.235 6.01 C 9.141 6.181 9.859 7.743 10.264 8.445 C 10.55 8.954 10.364 9.47 10.097 9.688 C 9.736 9.979 9.171 10.38 9.289 10.783 C 9.5 11.5 12 14 13.23 14.711 C 13.695 14.98 14.033 14.27 14.321 13.907 C 14.53 13.627 15.047 13.46 15.555 13.736 C 16.314 14.178 17.029 14.692 17.69 15.27 C 18.02 15.546 18.098 15.954 17.869 16.385 C 17.466 17.144 16.3 18.146 15.454 17.942 C 13.976 17.587 8 15.27 6.08 8.558 C 5.972 8.24 6 8.12 6.014 8.006 Z"
+            transform="translate(1.8 1.8) scale(0.85)"
+          />
+        </symbol>
+      </defs>
+    </svg>
 
-<!-- Christmas Effects Container -->
-<div class="christmas-effects" id="christmasEffects"></div>
+    <!-- Christmas Effects Container -->
+    <div class="christmas-effects" id="christmasEffects"></div>
 
-<div class="strip">
-  <div class="wrap">
-    <div class="group">
-      <span><svg class="i"><use href="#i-shield"/></svg>Secure Ordering</span>
-      <span><svg class="i"><use href="#i-lock"/></svg>Easy Payment</span>
-      <span><svg class="i"><use href="#i-undo"/></svg>Express Deliver</span>
-    </div>
-    <div class="group22">
-      <span><svg class="i"><use href="#i-call"/></svg>+1 (832) 689-7495</span>
-      <span><svg class="i"><use href="#i-email"/></svg>support@newlandsspharmacy.com</span>
-      <a href="https://wa.me/18326897495" ><span><svg class="i"><use href="#i-whatsapp"/></svg>Whats app</span></a>
-    </div>
-  </div>
-</div>
-
-<header class="top" id="top-bar">
-  <div class="wrap">
-    <a class="brand" href="#home" aria-label="Newlandss Pharmacy home">
-      <img class="logo" src="./assets/image/logobgremove.png" alt="">
-      <span><b>Newlandss</b><small>Pharmacy</small></span>
-    </a>
-    <div class="top-search" id="top-search">
-      <input id="q" type="search" placeholder="Search medicines, health products" aria-label="Search products" autocomplete="off"
-             role="combobox" aria-expanded="false" aria-controls="ss-panel" aria-autocomplete="list" aria-haspopup="listbox">
-      <svg class="i"><use href="#i-search"/></svg>
-      <div class="ss-panel" id="ss-panel" role="listbox" aria-label="Search suggestions" hidden></div>
-    </div>
-    <nav class="menu" aria-label="Main">
-      <a class="menu_a" href="#home" aria-current="page">Home</a>
-      <a class="menu_a" href="productPage.html">Shop</a>
-      <a class="menu_a" href="checkout.html">Checkout</a>
-      <a class="menu_a" href="cart.html"><svg class="i"><use href="#i-cart"/></svg><span class="badge-n" id="cartn">0</span></a>
-        <div class="acct" id="accountMenu">
-          <a href="/login" class="acct__btn" id="acctGuest" title="Sign in or create an account">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
-            <span class="acct__label">My Account</span>
-          </a>
-          <button type="button" class="acct__btn" id="acctUser" aria-haspopup="true" aria-expanded="false" aria-controls="acctMenu" hidden>
-            <span class="acct__avatar" id="acctAvatar" aria-hidden="true"></span>
-            <span class="acct__label">Account</span>
-            <svg class="acct__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </button>
-          <div class="acct__menu" id="acctMenu" hidden>
-            <a href="/orders.html" class="acct__item" id="acctOrders">
-              <span>My Orders</span>
-            </a>
-            <div class="acct__who"><span>Signed in as</span><strong id="acctEmail"></strong></div>
-            <button type="button" class="acct__item acct__item--danger" id="acctSignOut">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
-              Sign out
-            </button>
-            <div class="acct__error" id="acctError" role="alert" hidden></div>
-          </div>
+    <div class="strip">
+      <div class="wrap">
+        <div class="group">
+          <span
+            ><svg class="i"><use href="#i-shield" /></svg>Secure Ordering</span
+          >
+          <span
+            ><svg class="i"><use href="#i-lock" /></svg>Easy Payment</span
+          >
+          <span
+            ><svg class="i"><use href="#i-undo" /></svg>Express Deliver</span
+          >
         </div>
-    </nav>
-  </div>
-</header>
-
-<section class="hero" id="home">
-  <div class="blob b1" aria-hidden="true"></div>
-  <div class="blob b2" aria-hidden="true"></div>
-  <div class="wrap hero-in">
-    <div>
-      <p class="eyebrow in" style="--d:0">Your health, our priority</p>
-      <h1 class="in" style="--d:1">Everyday medicines, <em>delivered with care</em></h1>
-      <p class="lead in" style="--d:2">Order health essentials online. Every order is checked by a registered pharmacist before it ships.</p>
-      <a class="btn in" style="--d:3" href="#featured">Shop Medicines <svg class="i"><use href="#i-arrow"/></svg></a>
+        <div class="group22">
+          <span
+            ><svg class="i"><use href="#i-call" /></svg>+1 (832) 689-7495</span
+          >
+          <span
+            ><svg class="i"><use href="#i-email" /></svg
+            >support@newlandsspharmacy.com</span
+          >
+          <a href="https://wa.me/18326897495"
+            ><span
+              ><svg class="i"><use href="#i-whatsapp" /></svg>Whats app</span
+            ></a
+          >
+        </div>
+      </div>
     </div>
-    <div class="hero-art in" style="--d:2" aria-hidden="true">
+
+    <header class="top" id="top-bar">
+      <div class="wrap">
+        <a class="brand" href="#home" aria-label="Newlandss Pharmacy home">
+          <img class="logo" src="./assets/image/logobgremove.png" alt="" />
+          <span><b>Newlandss</b><small>Pharmacy</small></span>
+        </a>
+        <div class="top-search" id="top-search">
+          <input
+            id="q"
+            type="search"
+            placeholder="Search medicines, health products"
+            aria-label="Search products"
+            autocomplete="off"
+            role="combobox"
+            aria-expanded="false"
+            aria-controls="ss-panel"
+            aria-autocomplete="list"
+            aria-haspopup="listbox"
+          />
+          <svg class="i"><use href="#i-search" /></svg>
+          <div
+            class="ss-panel"
+            id="ss-panel"
+            role="listbox"
+            aria-label="Search suggestions"
+            hidden
+          ></div>
+        </div>
+        <nav class="menu" aria-label="Main">
+          <a class="menu_a" href="#home" aria-current="page">Home</a>
+          <a class="menu_a" href="productPage.html">Shop</a>
+          <a class="menu_a" href="checkout.html">Checkout</a>
+          <a class="menu_a" href="cart.html"
+            ><svg class="i"><use href="#i-cart" /></svg
+            ><span class="badge-n" id="cartn">0</span></a
+          >
+          <div class="acct" id="accountMenu">
+            <a
+              href="/login"
+              class="acct__btn"
+              id="acctGuest"
+              title="Sign in or create an account"
+            >
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+              <span class="acct__label">My Account</span>
+            </a>
+            <button
+              type="button"
+              class="acct__btn"
+              id="acctUser"
+              aria-haspopup="true"
+              aria-expanded="false"
+              aria-controls="acctMenu"
+              hidden
+            >
+              <span
+                class="acct__avatar"
+                id="acctAvatar"
+                aria-hidden="true"
+              ></span>
+              <span class="acct__label">Account</span>
+              <svg
+                class="acct__chev"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="acct__menu" id="acctMenu" hidden>
+              <a href="/orders.html" class="acct__item" id="acctOrders">
+                <span>My Orders</span>
+              </a>
+              <div class="acct__who">
+                <span>Signed in as</span><strong id="acctEmail"></strong>
+              </div>
+              <button
+                type="button"
+                class="acct__item acct__item--danger"
+                id="acctSignOut"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                  <polyline points="16 17 21 12 16 7"></polyline>
+                  <line x1="21" y1="12" x2="9" y2="12"></line>
+                </svg>
+                Sign out
+              </button>
+              <div class="acct__error" id="acctError" role="alert" hidden></div>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="blob b1" aria-hidden="true"></div>
+      <div class="blob b2" aria-hidden="true"></div>
+      <div class="wrap hero-in">
+        <div>
+          <p class="eyebrow in" style="--d: 0">Your health, our priority</p>
+          <h1 class="in" style="--d: 1">
+            Everyday medicines, <em>delivered with care</em>
+          </h1>
+          <p class="lead in" style="--d: 2">
+            Order health essentials online. Every order is checked by a
+            registered pharmacist before it ships.
+          </p>
+          <a class="btn in" style="--d: 3" href="#featured"
+            >Shop Medicines <svg class="i"><use href="#i-arrow" /></svg
+          ></a>
+        </div>
+        <!-- <div class="hero-art in" style="--d:2" aria-hidden="true">
       <svg viewBox="0 0 560 340" preserveAspectRatio="xMidYMax meet">
         <g class="float f2">
           <rect x="150" y="70" width="120" height="190" rx="4" fill="var(--box)" opacity=".7"/>
@@ -139,201 +360,943 @@
         </g>
       </svg>
       <div class="script">Health<span>Made Easy</span></div>
-    </div>
-  </div>
-</section>
+    </div> -->
 
-<main class="wrap">
-  <section class="sec" id="featured" aria-labelledby="feat-h">
-    <div class="sec-head reveal">
-      <div>
-        <h2 id="feat-h">Best Sellers </h2>
-        <p>Popular everyday products, available at your convenience.</p>
+        <div class="hero-art in" style="--d: 2" aria-hidden="true">
+          <svg
+            viewBox="0 0 560 340"
+            preserveAspectRatio="xMidYMax meet"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <style>
+              .xmas-light {
+                animation: xmasTwinkle 2s ease-in-out infinite alternate;
+                animation-delay: var(--delay, 0s);
+              }
+
+              .xmas-star {
+                animation: xmasGlow 2.5s ease-in-out infinite alternate;
+                transform-origin: 225px 42px;
+              }
+
+              .xmas-sparkle {
+                animation: xmasSparkle 3s ease-in-out infinite;
+                animation-delay: var(--delay, 0s);
+              }
+
+              @keyframes xmasTwinkle {
+                0% {
+                  opacity: 0.45;
+                  filter: drop-shadow(0 0 2px currentColor);
+                }
+                100% {
+                  opacity: 1;
+                  filter: drop-shadow(0 0 8px currentColor);
+                }
+              }
+
+              @keyframes xmasGlow {
+                0% {
+                  transform: scale(0.95);
+                  filter: drop-shadow(0 0 4px #ffd700);
+                }
+                100% {
+                  transform: scale(1.06);
+                  filter: drop-shadow(0 0 14px #ffd700);
+                }
+              }
+
+              @keyframes xmasSparkle {
+                0%,
+                100% {
+                  opacity: 0.2;
+                }
+                50% {
+                  opacity: 1;
+                }
+              }
+
+              @media (prefers-reduced-motion: reduce) {
+                .xmas-light,
+                .xmas-star,
+                .xmas-sparkle {
+                  animation: none;
+                }
+              }
+            </style>
+
+            <defs>
+              <!-- Christmas tree gradients -->
+              <linearGradient
+                id="xmasTreeDark"
+                x1="0%"
+                y1="0%"
+                x2="100%"
+                y2="100%"
+              >
+                <stop offset="0%" stop-color="#239b66" />
+                <stop offset="100%" stop-color="#06452f" />
+              </linearGradient>
+
+              <linearGradient
+                id="xmasTreeLight"
+                x1="0%"
+                y1="0%"
+                x2="100%"
+                y2="100%"
+              >
+                <stop offset="0%" stop-color="#43cf87" />
+                <stop offset="100%" stop-color="#087447" />
+              </linearGradient>
+
+              <linearGradient id="xmasGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#fff5bc" />
+                <stop offset="50%" stop-color="#ffd45c" />
+                <stop offset="100%" stop-color="#d99520" />
+              </linearGradient>
+
+              <radialGradient id="xmasHalo">
+                <stop offset="0%" stop-color="#ffd700" stop-opacity=".4" />
+                <stop offset="100%" stop-color="#ffd700" stop-opacity="0" />
+              </radialGradient>
+
+              <linearGradient id="xmasRed">
+                <stop offset="0%" stop-color="#ef5364" />
+                <stop offset="100%" stop-color="#a71936" />
+              </linearGradient>
+
+              <linearGradient id="xmasBlue">
+                <stop offset="0%" stop-color="#69b7ff" />
+                <stop offset="100%" stop-color="#2455ad" />
+              </linearGradient>
+
+              <!-- Reusable sparkle -->
+              <g id="xmasSnowStar">
+                <path
+                  d="M-5 0H5 M0 -5V5 M-3 -3L3 3 M-3 3L3 -3"
+                  fill="none"
+                  stroke="#eaf4ff"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+              </g>
+            </defs>
+
+            <!-- Ground shadow -->
+            <ellipse
+              cx="245"
+              cy="310"
+              rx="165"
+              ry="13"
+              fill="#ffffff"
+              opacity=".08"
+            />
+
+            <ellipse
+              cx="245"
+              cy="307"
+              rx="140"
+              ry="7"
+              fill="#dcecff"
+              opacity=".12"
+            />
+
+            <!-- Background sparkles -->
+            <g class="xmas-sparkle" style="--delay: 0s">
+              <use href="#xmasSnowStar" x="75" y="70" />
+              <use href="#xmasSnowStar" x="340" y="55" />
+              <use href="#xmasSnowStar" x="480" y="260" />
+            </g>
+
+            <g class="xmas-sparkle" style="--delay: 1s">
+              <use href="#xmasSnowStar" x="115" y="145" />
+              <use href="#xmasSnowStar" x="460" y="45" />
+              <use href="#xmasSnowStar" x="390" y="240" />
+            </g>
+
+            <g class="xmas-sparkle" style="--delay: 2s">
+              <use href="#xmasSnowStar" x="75" y="235" />
+              <use href="#xmasSnowStar" x="310" y="100" />
+              <use href="#xmasSnowStar" x="520" y="215" />
+            </g>
+
+            <!-- Tree trunk -->
+            <rect
+              x="209"
+              y="250"
+              width="32"
+              height="52"
+              rx="4"
+              fill="#805136"
+            />
+
+            <rect
+              x="209"
+              y="250"
+              width="10"
+              height="52"
+              rx="3"
+              fill="#a76b44"
+            />
+
+            <!-- Bottom tree branches -->
+            <path
+              d="M225 105
+             Q187 190 109 269
+             Q165 286 225 280
+             Q285 286 341 269
+             Q263 190 225 105Z"
+              fill="url(#xmasTreeDark)"
+            />
+
+            <!-- Middle tree branches -->
+            <path
+              d="M225 73
+             Q190 150 135 210
+             Q180 228 225 220
+             Q270 228 315 210
+             Q260 150 225 73Z"
+              fill="url(#xmasTreeLight)"
+            />
+
+            <!-- Top tree branches -->
+            <path
+              d="M225 42
+             Q198 108 161 148
+             Q190 162 225 157
+             Q260 162 289 148
+             Q252 108 225 42Z"
+              fill="url(#xmasTreeLight)"
+            />
+
+            <!-- Snow on branches -->
+            <g fill="#e8f7ff" opacity=".8">
+              <path
+                d="M161 148 Q184 154 199 152
+               Q180 164 161 153Z"
+              />
+
+              <path
+                d="M250 153 Q270 154 289 148
+               L289 154 Q270 165 250 153Z"
+              />
+
+              <path
+                d="M135 210 Q163 219 184 216
+               Q162 231 135 215Z"
+              />
+
+              <path
+                d="M269 216 Q292 219 315 210
+               L315 216 Q290 231 269 216Z"
+              />
+
+              <path
+                d="M109 269 Q144 280 174 278
+               Q143 290 109 275Z"
+              />
+
+              <path
+                d="M280 278 Q313 280 341 269
+               L341 275 Q310 290 280 278Z"
+              />
+            </g>
+
+            <!-- Golden decoration strings -->
+            <g
+              fill="none"
+              stroke="#f6ce70"
+              stroke-width="2.5"
+              stroke-linecap="round"
+            >
+              <path d="M177 128 Q219 158 269 124" />
+              <path d="M151 194 Q219 228 293 184" />
+              <path d="M129 255 Q221 289 320 242" />
+            </g>
+
+            <!-- Red animated lights -->
+            <g fill="#ff5268" color="#ff5268">
+              <circle
+                class="xmas-light"
+                style="--delay: 0s"
+                cx="193"
+                cy="105"
+                r="5.5"
+              />
+
+              <circle
+                class="xmas-light"
+                style="--delay: 0.8s"
+                cx="267"
+                cy="165"
+                r="6"
+              />
+
+              <circle
+                class="xmas-light"
+                style="--delay: 1.4s"
+                cx="155"
+                cy="238"
+                r="6"
+              />
+
+              <circle
+                class="xmas-light"
+                style="--delay: 0.4s"
+                cx="235"
+                cy="262"
+                r="6"
+              />
+            </g>
+
+            <!-- Golden animated lights -->
+            <g fill="#ffdc65" color="#ffdc65">
+              <circle
+                class="xmas-light"
+                style="--delay: 0.5s"
+                cx="246"
+                cy="118"
+                r="5.5"
+              />
+
+              <circle
+                class="xmas-light"
+                style="--delay: 1.2s"
+                cx="179"
+                cy="174"
+                r="6"
+              />
+
+              <circle
+                class="xmas-light"
+                style="--delay: 0.2s"
+                cx="281"
+                cy="245"
+                r="6"
+              />
+
+              <circle
+                class="xmas-light"
+                style="--delay: 1.6s"
+                cx="195"
+                cy="239"
+                r="6"
+              />
+            </g>
+
+            <!-- Blue animated lights -->
+            <g fill="#72d4ff" color="#72d4ff">
+              <circle
+                class="xmas-light"
+                style="--delay: 0.7s"
+                cx="201"
+                cy="145"
+                r="5.5"
+              />
+
+              <circle
+                class="xmas-light"
+                style="--delay: 1.1s"
+                cx="222"
+                cy="205"
+                r="6"
+              />
+
+              <circle
+                class="xmas-light"
+                style="--delay: 0.3s"
+                cx="250"
+                cy="188"
+                r="6"
+              />
+
+              <circle
+                class="xmas-light"
+                style="--delay: 1.8s"
+                cx="306"
+                cy="260"
+                r="6"
+              />
+            </g>
+
+            <!-- Decorative ornaments -->
+            <g stroke="#ffe6a3" stroke-width="1">
+              <circle cx="220" cy="112" r="7" fill="#d82e4c" />
+              <circle cx="205" cy="183" r="8" fill="#e9ad32" />
+              <circle cx="255" cy="230" r="8" fill="#d82e4c" />
+              <circle cx="176" cy="257" r="7" fill="#498fe9" />
+            </g>
+
+            <!-- Golden star glow -->
+            <circle cx="225" cy="42" r="46" fill="url(#xmasHalo)" />
+
+            <!-- Animated Christmas star -->
+            <path
+              class="xmas-star"
+              d="M225 14
+             L232 34
+             L254 34
+             L237 48
+             L243 69
+             L225 56
+             L207 69
+             L213 48
+             L196 34
+             L218 34Z"
+              fill="url(#xmasGold)"
+            />
+
+            <!-- Red gift box -->
+            <g>
+              <rect
+                x="101"
+                y="267"
+                width="65"
+                height="43"
+                rx="4"
+                fill="url(#xmasRed)"
+              />
+
+              <rect x="129" y="267" width="9" height="43" fill="#ffdc80" />
+
+              <rect
+                x="97"
+                y="264"
+                width="73"
+                height="11"
+                rx="3"
+                fill="#ef5364"
+              />
+
+              <rect x="129" y="264" width="9" height="11" fill="#ffdc80" />
+
+              <path
+                d="M133 264
+               C99 259 112 237 133 264
+               C154 237 167 259 133 264"
+                fill="none"
+                stroke="#ffdc80"
+                stroke-width="3.5"
+              />
+            </g>
+
+            <!-- Blue gift box -->
+            <g>
+              <rect
+                x="155"
+                y="280"
+                width="53"
+                height="35"
+                rx="3"
+                fill="url(#xmasBlue)"
+              />
+
+              <rect x="178" y="280" width="8" height="35" fill="#ffe5a1" />
+
+              <rect
+                x="152"
+                y="277"
+                width="59"
+                height="10"
+                rx="3"
+                fill="#69b7ff"
+              />
+
+              <rect x="178" y="277" width="8" height="10" fill="#ffe5a1" />
+
+              <path
+                d="M182 277
+               C155 273 163 252 182 277
+               C201 252 209 273 182 277"
+                fill="none"
+                stroke="#ffe5a1"
+                stroke-width="3"
+              />
+            </g>
+
+            <!-- Large red gift box -->
+            <g>
+              <rect
+                x="260"
+                y="270"
+                width="65"
+                height="45"
+                rx="4"
+                fill="url(#xmasRed)"
+              />
+
+              <rect x="288" y="270" width="9" height="45" fill="#ffdc80" />
+
+              <rect
+                x="256"
+                y="266"
+                width="73"
+                height="12"
+                rx="3"
+                fill="#ef5364"
+              />
+
+              <rect x="288" y="266" width="9" height="12" fill="#ffdc80" />
+
+              <path
+                d="M292 266
+               C258 260 271 240 292 266
+               C313 240 326 260 292 266"
+                fill="none"
+                stroke="#ffdc80"
+                stroke-width="3.5"
+              />
+            </g>
+
+            <!-- Golden gift box -->
+            <g>
+              <rect
+                x="324"
+                y="284"
+                width="46"
+                height="31"
+                rx="3"
+                fill="#dca334"
+              />
+
+              <rect x="343" y="284" width="8" height="31" fill="#fff1c7" />
+
+              <rect
+                x="321"
+                y="281"
+                width="52"
+                height="9"
+                rx="3"
+                fill="#f4c55b"
+              />
+
+              <rect x="343" y="281" width="8" height="9" fill="#fff1c7" />
+
+              <path
+                d="M347 281
+               C323 277 330 259 347 281
+               C364 259 371 277 347 281"
+                fill="none"
+                stroke="#fff1c7"
+                stroke-width="3"
+              />
+            </g>
+
+            <!-- Christmas greeting -->
+            <g
+              font-family="'Caveat', cursive"
+              font-weight="600"
+              text-anchor="middle"
+              transform="rotate(-6 420 155)"
+            >
+              <text x="410" y="133" font-size="59" fill="url(#xmasGold)">
+                Merry
+              </text>
+
+              <text x="420" y="185" font-size="51" fill="#fff5dc">
+                Christmas
+              </text>
+
+              <!-- Decorative underline -->
+              <path
+                d="M340 201 Q420 216 505 196"
+                fill="none"
+                stroke="#e7bc65"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </g>
+          </svg>
+        </div>
       </div>
-      <button class="viewall" type="button" data-go-products_category1>View All <svg class="i"><use href="#i-arrow"/></svg></button>
-    </div>
-    <div class="grid" id="grid-feat"></div>
-  </section>
+    </section>
 
-  <section class="cta reveal" aria-labelledby="cta-h">
-    <div class="cta-box">
-      <p class="k">The full range</p>
-      <h2 id="cta-h">Looking for something else?</h2>
-      <p class="s">Browse every product we stock, from Pain Relief and Anti Anxiety and  Sleep Medication .</p>
-      <button class="cta-btn" id="cta-btn" type="button" aria-expanded="false" aria-controls="catalog">
-        <span id="cta-label">View All Products</span><svg class="i"><use href="#i-arrow"/></svg>
-      </button>
-    </div>
-  </section>
-
-  <div class="expand" id="catalog-wrap">
-    <div id="catalog" inert>
-      <section class="catalog" aria-labelledby="cat-h">
-        <div class="catalog-head">
+    <main class="wrap">
+      <section class="sec" id="featured" aria-labelledby="feat-h">
+        <div class="sec-head reveal">
           <div>
-            <h2 id="cat-h">All Products</h2>
-            <p id="cat-count" aria-live="polite"></p>
+            <h2 id="feat-h">Best Sellers</h2>
+            <p>Popular everyday products, available at your convenience.</p>
+          </div>
+          <button class="viewall" type="button" data-go-products_category1>
+            View All <svg class="i"><use href="#i-arrow" /></svg>
+          </button>
+        </div>
+        <div class="grid" id="grid-feat"></div>
+      </section>
+
+      <section class="cta reveal" aria-labelledby="cta-h">
+        <div class="cta-box">
+          <p class="k">The full range</p>
+          <h2 id="cta-h">Looking for something else?</h2>
+          <p class="s">
+            Browse every product we stock, from Pain Relief and Anti Anxiety and
+            Sleep Medication .
+          </p>
+          <button
+            class="cta-btn"
+            id="cta-btn"
+            type="button"
+            aria-expanded="false"
+            aria-controls="catalog"
+          >
+            <span id="cta-label">View All Products</span
+            ><svg class="i"><use href="#i-arrow" /></svg>
+          </button>
+        </div>
+      </section>
+
+      <div class="expand" id="catalog-wrap">
+        <div id="catalog" inert>
+          <section class="catalog" aria-labelledby="cat-h">
+            <div class="catalog-head">
+              <div>
+                <h2 id="cat-h">All Products</h2>
+                <p id="cat-count" aria-live="polite"></p>
+              </div>
+            </div>
+            <div
+              class="tabs"
+              id="tabs"
+              role="group"
+              aria-label="Filter by category"
+            ></div>
+            <div class="grid" id="grid-all"></div>
+          </section>
+        </div>
+      </div>
+
+      <section class="msgus reveal" id="message-us" aria-labelledby="msgus-h">
+        <div class="copy">
+          <p class="eyebrow" style="margin-bottom: 10px; font-size: 13px">
+            Write to us
+          </p>
+          <h2 id="msgus-h">Send us a message</h2>
+          <p>
+            Share your email and your question, and our team will get back to
+            you.
+          </p>
+        </div>
+        <form id="contact-form" novalidate>
+          <div class="field">
+            <label for="cf-email">Your email</label>
+            <input
+              type="email"
+              id="cf-email"
+              name="email"
+              placeholder="you@example.com"
+              autocomplete="email"
+              maxlength="254"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label for="cf-message">Message</label>
+            <textarea
+              id="cf-message"
+              name="message"
+              placeholder="How can we help you?"
+              maxlength="2000"
+              required
+            ></textarea>
+          </div>
+          <input
+            class="hp"
+            type="text"
+            id="cf-website"
+            name="website"
+            tabindex="-1"
+            autocomplete="off"
+            aria-hidden="true"
+          />
+          <div class="actions">
+            <button class="btn" id="cf-send" type="submit">
+              Send Message <svg class="i"><use href="#i-send" /></svg>
+            </button>
+            <p
+              class="status"
+              id="cf-status"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </div>
+        </form>
+      </section>
+
+      <section class="help reveal" id="contact" aria-labelledby="help-h">
+        <div class="copy">
+          <p class="eyebrow" style="margin-bottom: 10px; font-size: 13px">
+            Need assistance?
+          </p>
+          <h2 id="help-h">We're here to help</h2>
+          <p>
+            Have a question about your order or a product? Our team is a message
+            away.
+          </p>
+          <a class="btn" href="#contact"
+            >Contact Us <svg class="i"><use href="#i-arrow" /></svg
+          ></a>
+        </div>
+        <div class="help-art" aria-hidden="true">
+          <svg viewBox="0 0 230 250">
+            <path d="M20 250c0-48 36-70 95-70s95 22 95 70Z" fill="#fff" />
+            <path d="M96 182l19 38 19-38Z" fill="#cfe0f5" />
+            <rect
+              x="102"
+              y="150"
+              width="26"
+              height="36"
+              rx="10"
+              fill="#c98a67"
+            />
+            <ellipse cx="115" cy="108" rx="40" ry="48" fill="#d9987a" />
+            <path
+              d="M72 100c-4-44 24-62 48-60 28 2 44 24 40 58-8-22-22-30-44-30-20 0-34 10-44 32Z"
+              fill="#241b1a"
+            />
+            <path
+              d="M70 104c0 20 4 28 10 34M160 104c0 20-4 28-10 34"
+              stroke="#241b1a"
+              stroke-width="10"
+              stroke-linecap="round"
+              fill="none"
+            />
+            <path
+              d="M72 108a43 43 0 0 1 86 0"
+              stroke="#2a3033"
+              stroke-width="5"
+              fill="none"
+              stroke-linecap="round"
+            />
+            <rect x="64" y="104" width="12" height="26" rx="6" fill="#2a3033" />
+            <rect
+              x="154"
+              y="104"
+              width="12"
+              height="26"
+              rx="6"
+              fill="#2a3033"
+            />
+            <path
+              d="M70 128c0 26 20 34 40 34"
+              stroke="#2a3033"
+              stroke-width="3"
+              fill="none"
+              stroke-linecap="round"
+            />
+            <circle cx="112" cy="162" r="4.500" fill="#2a3033" />
+            <circle cx="98" cy="106" r="3.200" fill="#2a1a14" />
+            <circle cx="132" cy="106" r="3.200" fill="#2a1a14" />
+            <path
+              d="M100 128q15 14 30 0"
+              stroke="#7a2c2c"
+              stroke-width="3.500"
+              fill="#fff"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </div>
+        <div class="ways">
+          <div class="way">
+            <span class="ic"
+              ><svg class="i"><use href="#i-chat" /></svg
+            ></span>
+            <div><b>Live Chat</b><span>Quick support, anytime</span></div>
+          </div>
+          <div class="way">
+            <span class="ic"
+              ><svg class="i"><use href="#i-wa" /></svg
+            ></span>
+            <div>
+              <b>Call Us</b><span>+1 (832) 689-7495<br /></span>
+            </div>
+          </div>
+          <div class="way">
+            <span class="ic"
+              ><svg class="i"><use href="#i-mail" /></svg
+            ></span>
+            <div><b>Email Us</b><span>support@newlandsspharmacy.com</span></div>
           </div>
         </div>
-        <div class="tabs" id="tabs" role="group" aria-label="Filter by category"></div>
-        <div class="grid" id="grid-all"></div>
       </section>
-    </div>
-  </div>
+    </main>
 
-  <section class="msgus reveal" id="message-us" aria-labelledby="msgus-h">
-    <div class="copy">
-      <p class="eyebrow" style="margin-bottom:10px;font-size:13px">Write to us</p>
-      <h2 id="msgus-h">Send us a message</h2>
-      <p>Share your email and your question, and our team will get back to you.</p>
-    </div>
-    <form id="contact-form" novalidate>
-      <div class="field">
-        <label for="cf-email">Your email</label>
-        <input type="email" id="cf-email" name="email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
-      </div>
-
-      <div class="field">
-        <label for="cf-message">Message</label>
-        <textarea id="cf-message" name="message" placeholder="How can we help you?" maxlength="2000" required></textarea>
-      </div>
-      <input class="hp" type="text" id="cf-website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <div class="actions">
-        <button class="btn" id="cf-send" type="submit">Send Message <svg class="i"><use href="#i-send"/></svg></button>
-        <p class="status" id="cf-status" role="status" aria-live="polite"></p>
-      </div>
-    </form>
-  </section>
-
-  <section class="help reveal" id="contact" aria-labelledby="help-h">
-    <div class="copy">
-      <p class="eyebrow" style="margin-bottom:10px;font-size:13px">Need assistance?</p>
-      <h2 id="help-h">We're here to help</h2>
-      <p>Have a question about your order or a product? Our team is a message away.</p>
-      <a class="btn" href="#contact">Contact Us <svg class="i"><use href="#i-arrow"/></svg></a>
-    </div>
-    <div class="help-art" aria-hidden="true">
-      <svg viewBox="0 0 230 250">
-        <path d="M20 250c0-48 36-70 95-70s95 22 95 70Z" fill="#fff"/>
-        <path d="M96 182l19 38 19-38Z" fill="#cfe0f5"/>
-        <rect x="102" y="150" width="26" height="36" rx="10" fill="#c98a67"/>
-        <ellipse cx="115" cy="108" rx="40" ry="48" fill="#d9987a"/>
-        <path d="M72 100c-4-44 24-62 48-60 28 2 44 24 40 58-8-22-22-30-44-30-20 0-34 10-44 32Z" fill="#241b1a"/>
-        <path d="M70 104c0 20 4 28 10 34M160 104c0 20-4 28-10 34" stroke="#241b1a" stroke-width="10" stroke-linecap="round" fill="none"/>
-        <path d="M72 108a43 43 0 0 1 86 0" stroke="#2a3033" stroke-width="5" fill="none" stroke-linecap="round"/>
-        <rect x="64" y="104" width="12" height="26" rx="6" fill="#2a3033"/>
-        <rect x="154" y="104" width="12" height="26" rx="6" fill="#2a3033"/>
-        <path d="M70 128c0 26 20 34 40 34" stroke="#2a3033" stroke-width="3" fill="none" stroke-linecap="round"/>
-        <circle cx="112" cy="162" r="4.500" fill="#2a3033"/>
-        <circle cx="98" cy="106" r="3.200" fill="#2a1a14"/>
-        <circle cx="132" cy="106" r="3.200" fill="#2a1a14"/>
-        <path d="M100 128q15 14 30 0" stroke="#7a2c2c" stroke-width="3.500" fill="#fff" stroke-linejoin="round"/>
-      </svg>
-    </div>
-    <div class="ways">
-      <div class="way"><span class="ic"><svg class="i"><use href="#i-chat"/></svg></span><div><b>Live Chat</b><span>Quick support, anytime</span></div></div>
-      <div class="way"><span class="ic"><svg class="i"><use href="#i-wa"/></svg></span><div><b>Call Us</b><span>+1 (832) 689-7495<br></span></div></div>
-      <div class="way"><span class="ic"><svg class="i"><use href="#i-mail"/></svg></span><div><b>Email Us</b><span>support@newlandsspharmacy.com</span></div></div>
-    </div>
-  </section>
-</main>
-
-<footer class="site-foot">
-  <div class="wrap">
-    
-    <div class="sf-mid">
-      <nav aria-label="Shop links">
-        <h6>Shop</h6>
-        <ul><li><a href="productPage.html">All products</a></li><li><a href="checkout.html">Checkout</a></li><li><a href="cart.html">Cart</a></li></ul>
-      </nav>
-      <nav aria-label="Help links">
-        <h6>Help</h6>
-        <ul><li><a href="info.html#contact">Contact us</a></li><li><a href="info.html#delivery">Delivery information</a></li><li><a href="info.html#faqs">FAQs</a></li></ul>
-      </nav>
-      <nav aria-label="Company links">
-        <h6>Company</h6>
-        <ul><li><a href="info.html#about">About us</a></li><li><a href="info.html#privacy">Privacy policy</a></li><li><a href="info.html#terms">Terms of use</a></li></ul>
-      </nav>
-      <div class="sf-card">
-        <h6>Talk to us</h6>
-        <p class="hrs">24/7 Support</p>
-        <ul>
-          <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10 12 3.5 20.5 10v9.5a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1Z"/><path d="m4 10.5 8 6 8-6"/></svg><span>support@newlandsspharmacy.com</span></li>
-          <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h3l1.4 4-2 1.3a11 11 0 0 0 5.3 5.3l1.3-2 4 1.4v3a2 2 0 0 1-2.2 2A15.5 15.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z"/></svg><span>+1 (832) 689-7495</span></li>
-          <li> <a href="https://wa.me/18326897495" > <svg class="i" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path
-              d="M 6.014 8.006 C 6.128 7.102 7.303 5.874 8.235 6.01 C 9.141 6.181 9.859 7.743 10.264 8.445 C 10.55 8.954 10.364 9.47 10.097 9.688 C 9.736 9.979 9.171 10.38 9.289 10.783 C 9.5 11.5 12 14 13.23 14.711 C 13.695 14.98 14.033 14.27 14.321 13.907 C 14.53 13.627 15.047 13.46 15.555 13.736 C 16.314 14.178 17.029 14.692 17.69 15.27 C 18.02 15.546 18.098 15.954 17.869 16.385 C 17.466 17.144 16.3 18.146 15.454 17.942 C 13.976 17.587 8 15.27 6.08 8.558 C 5.972 8.24 6 8.12 6.014 8.006 Z"
-              transform="translate(1.8 1.8) scale(0.85)"
-            /><path d="M12 22.2C10.85 22.2 10.15 22.05 9.2 21.75L6 23L6.3 19.1C3.1 17.3 1.5 14.9 1.5 12C1.5 6.2 6.2 1.5 12 1.5S22.5 6.2 22.5 12 17.8 22.2 12 22.2Z" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(0.5 0) scale(0.96)"/>
-            </svg></a><a href="https://wa.me/18326897495" ><span>+1 (832) 689-7495</span> </a> </li>
-        </ul>
-      </div>
-    </div>
-    <div class="sf-top">
-      <div class="footer-payments">
-          <img
-            src="https://ik.imagekit.io/mfvwf4ean/Syncore/Payment/cart-03.jpg?updatedAt=1780988238699"
-          />
-          <img
-            src="https://ik.imagekit.io/mfvwf4ean/Syncore/Payment/cart-02.jpg?updatedAt=1780988238675"
-          />
-          <img
-            src="https://ik.imagekit.io/mfvwf4ean/Syncore/Payment/cart-08.png?updatedAt=1781025891872"
-          />
-          <img
-            src="https://ik.imagekit.io/mfvwf4ean/Syncore/Payment/Tether%20USDT%20Logo.png"
-          />
-          <img
-            src="https://ik.imagekit.io/mfvwf4ean/Syncore/Payment/cart-05.jpg?updatedAt=1780988238776"
-          />
+    <footer class="site-foot">
+      <div class="wrap">
+        <div class="sf-mid">
+          <nav aria-label="Shop links">
+            <h6>Shop</h6>
+            <ul>
+              <li><a href="productPage.html">All products</a></li>
+              <li><a href="checkout.html">Checkout</a></li>
+              <li><a href="cart.html">Cart</a></li>
+            </ul>
+          </nav>
+          <nav aria-label="Help links">
+            <h6>Help</h6>
+            <ul>
+              <li><a href="info.html#contact">Contact us</a></li>
+              <li><a href="info.html#delivery">Delivery information</a></li>
+              <li><a href="info.html#faqs">FAQs</a></li>
+            </ul>
+          </nav>
+          <nav aria-label="Company links">
+            <h6>Company</h6>
+            <ul>
+              <li><a href="info.html#about">About us</a></li>
+              <li><a href="info.html#privacy">Privacy policy</a></li>
+              <li><a href="info.html#terms">Terms of use</a></li>
+            </ul>
+          </nav>
+          <div class="sf-card">
+            <h6>Talk to us</h6>
+            <p class="hrs">24/7 Support</p>
+            <ul>
+              <li>
+                <svg class="i" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M3.5 10 12 3.5 20.5 10v9.5a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1Z"
+                  />
+                  <path d="m4 10.5 8 6 8-6" /></svg
+                ><span>support@newlandsspharmacy.com</span>
+              </li>
+              <li>
+                <svg class="i" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M6.5 3.5h3l1.4 4-2 1.3a11 11 0 0 0 5.3 5.3l1.3-2 4 1.4v3a2 2 0 0 1-2.2 2A15.5 15.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z"
+                  /></svg
+                ><span>+1 (832) 689-7495</span>
+              </li>
+              <li>
+                <a href="https://wa.me/18326897495">
+                  <svg
+                    class="i"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M 6.014 8.006 C 6.128 7.102 7.303 5.874 8.235 6.01 C 9.141 6.181 9.859 7.743 10.264 8.445 C 10.55 8.954 10.364 9.47 10.097 9.688 C 9.736 9.979 9.171 10.38 9.289 10.783 C 9.5 11.5 12 14 13.23 14.711 C 13.695 14.98 14.033 14.27 14.321 13.907 C 14.53 13.627 15.047 13.46 15.555 13.736 C 16.314 14.178 17.029 14.692 17.69 15.27 C 18.02 15.546 18.098 15.954 17.869 16.385 C 17.466 17.144 16.3 18.146 15.454 17.942 C 13.976 17.587 8 15.27 6.08 8.558 C 5.972 8.24 6 8.12 6.014 8.006 Z"
+                      transform="translate(1.8 1.8) scale(0.85)"
+                    />
+                    <path
+                      d="M12 22.2C10.85 22.2 10.15 22.05 9.2 21.75L6 23L6.3 19.1C3.1 17.3 1.5 14.9 1.5 12C1.5 6.2 6.2 1.5 12 1.5S22.5 6.2 22.5 12 17.8 22.2 12 22.2Z"
+                      stroke="currentColor"
+                      stroke-width="1.35"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      fill="none"
+                      transform="translate(0.5 0) scale(0.96)"
+                    /></svg></a
+                ><a href="https://wa.me/18326897495"
+                  ><span>+1 (832) 689-7495</span>
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
-    </div>
-    <div class="sf-bot">
-      <span>© 2026 MCland Pharma. All rights reserved. Licensed Pharmaceutical Provider.</span>
-      <nav aria-label="Legal"><a href="info.html#privacy">Privacy</a><a href="info.html#terms">Terms</a></nav>
-    </div>
-  </div>
-</footer>
+        <div class="sf-top">
+          <div class="footer-payments">
+            <img
+              src="https://ik.imagekit.io/mfvwf4ean/Syncore/Payment/cart-03.jpg?updatedAt=1780988238699"
+            />
+            <img
+              src="https://ik.imagekit.io/mfvwf4ean/Syncore/Payment/cart-02.jpg?updatedAt=1780988238675"
+            />
+            <img
+              src="https://ik.imagekit.io/mfvwf4ean/Syncore/Payment/cart-08.png?updatedAt=1781025891872"
+            />
+            <img
+              src="https://ik.imagekit.io/mfvwf4ean/Syncore/Payment/Tether%20USDT%20Logo.png"
+            />
+            <img
+              src="https://ik.imagekit.io/mfvwf4ean/Syncore/Payment/cart-05.jpg?updatedAt=1780988238776"
+            />
+          </div>
+        </div>
+        <div class="sf-bot">
+          <span
+            >© 2026 MCland Pharma. All rights reserved. Licensed Pharmaceutical
+            Provider.</span
+          >
+          <nav aria-label="Legal">
+            <a href="info.html#privacy">Privacy</a
+            ><a href="info.html#terms">Terms</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
 
-<script>
-(function () {
-  var form = document.getElementById('contact-form');
-  if (!form) return;
-  var btn = document.getElementById('cf-send');
-  var status = document.getElementById('cf-status');
-  function setStatus(msg, type) { status.textContent = msg; status.className = 'status' + (type ? ' ' + type : ''); }
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var email = document.getElementById('cf-email').value.trim();
-    var message = document.getElementById('cf-message').value.trim();
-    var website = document.getElementById('cf-website').value;
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { setStatus('Please enter a valid email address.', 'err'); return; }
-    if (message.length < 5) { setStatus('Please write a short message.', 'err'); return; }
-    btn.disabled = true;
-    setStatus('Sending...', '');
-    fetch('/api/contact-message', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ email: email, message: message, website: website })
-    })
-      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, d: d }; }); })
-      .then(function (res) {
-        if (res.ok && res.d.success) {
-          setStatus('Thank you! Your message has been sent.', 'ok');
-          form.reset();
-        } else {
-          setStatus(res.d.message || 'Could not send your message. Please try again.', 'err');
+    <script>
+      (function () {
+        var form = document.getElementById("contact-form");
+        if (!form) return;
+        var btn = document.getElementById("cf-send");
+        var status = document.getElementById("cf-status");
+        function setStatus(msg, type) {
+          status.textContent = msg;
+          status.className = "status" + (type ? " " + type : "");
         }
-      })
-      .catch(function () { setStatus('Network error. Please try again.', 'err'); })
-      .then(function () { btn.disabled = false; });
-  });
-})();
-</script>
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var email = document.getElementById("cf-email").value.trim();
+          var message = document.getElementById("cf-message").value.trim();
+          var website = document.getElementById("cf-website").value;
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            setStatus("Please enter a valid email address.", "err");
+            return;
+          }
+          if (message.length < 5) {
+            setStatus("Please write a short message.", "err");
+            return;
+          }
+          btn.disabled = true;
+          setStatus("Sending...", "");
+          fetch("/api/contact-message", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              email: email,
+              message: message,
+              website: website,
+            }),
+          })
+            .then(function (r) {
+              return r
+                .json()
+                .catch(function () {
+                  return {};
+                })
+                .then(function (d) {
+                  return { ok: r.ok, d: d };
+                });
+            })
+            .then(function (res) {
+              if (res.ok && res.d.success) {
+                setStatus("Thank you! Your message has been sent.", "ok");
+                form.reset();
+              } else {
+                setStatus(
+                  res.d.message ||
+                    "Could not send your message. Please try again.",
+                  "err",
+                );
+              }
+            })
+            .catch(function () {
+              setStatus("Network error. Please try again.", "err");
+            })
+            .then(function () {
+              btn.disabled = false;
+            });
+        });
+      })();
+    </script>
 
-
-<script>
-  window.$crisp = [];
+    <script>
+      window.$crisp = [];
       window.CRISP_WEBSITE_ID = "68987257-808e-403d-a06c-35b3ec18c3ef";
       (function () {
         var d = document;
@@ -343,422 +1306,605 @@
         d.getElementsByTagName("head")[0].appendChild(s);
       })();
 
-(function () {
-  var $ = function (id) { return document.getElementById(id); };
-  var esc = function (s) {
-    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
-      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
-    });
-  };
-  var money = function (v) {
-    var amount = Number(v);
-    return Number.isFinite(amount) ? "₹" + amount.toLocaleString("en-IN", { maximumFractionDigits: 2 }) : "Price unavailable";
-  };
-  var API_BASE = ""; // Use same-origin API routes from the existing Express server.
-  var products = [];
-  var variants = [];
-  var cat = "All";
-  var query = "";
-  var open = false;
-  var tt;
+      (function () {
+        var $ = function (id) {
+          return document.getElementById(id);
+        };
+        var esc = function (s) {
+          return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+            return {
+              "&": "&amp;",
+              "<": "&lt;",
+              ">": "&gt;",
+              '"': "&quot;",
+              "'": "&#39;",
+            }[c];
+          });
+        };
+        var money = function (v) {
+          var amount = Number(v);
+          return Number.isFinite(amount)
+            ? "₹" + amount.toLocaleString("en-IN", { maximumFractionDigits: 2 })
+            : "Price unavailable";
+        };
+        var API_BASE = ""; // Use same-origin API routes from the existing Express server.
+        var products = [];
+        var variants = [];
+        var cat = "All";
+        var query = "";
+        var open = false;
+        var tt;
 
-  function toast(msg) {
-    var t = $("toast");
-    if (!t) return;
-    t.textContent = msg;
-    t.classList.add("show");
-    clearTimeout(tt);
-    tt = setTimeout(function () { t.classList.remove("show"); }, 2200);
-  }
+        function toast(msg) {
+          var t = $("toast");
+          if (!t) return;
+          t.textContent = msg;
+          t.classList.add("show");
+          clearTimeout(tt);
+          tt = setTimeout(function () {
+            t.classList.remove("show");
+          }, 2200);
+        }
 
-  function productImage(p) {
-    return p.image_url || p.primary_img || p.primary_image || "";
-  }
+        function productImage(p) {
+          return p.image_url || p.primary_img || p.primary_image || "";
+        }
 
-  function productVariants(p) {
-    return variants.filter(function (v) {
-      return String(v.product_id) === String(p.product_id);
-    });
-  }
+        function productVariants(p) {
+          return variants.filter(function (v) {
+            return String(v.product_id) === String(p.product_id);
+          });
+        }
 
-  function getPrice(p) {
-    var list = productVariants(p);
-    if (!list.length) return { current: null, original: null };
+        function getPrice(p) {
+          var list = productVariants(p);
+          if (!list.length) return { current: null, original: null };
 
-    // Prefer the offer price when available, otherwise show the box price,
-    // then the per-pill price. These are the fields exposed by the backend.
-    var priced = list.map(function (v) {
-      var offer = Number(v.offer_price);
-      var box = Number(v.price_per_box);
-      var pill = Number(v.price_per_pill);
-      var current = Number.isFinite(offer) && v.offer_price !== null && v.offer_price !== ""
-        ? offer
-        : Number.isFinite(box) && v.price_per_box !== null && v.price_per_box !== ""
-          ? box
-          : Number.isFinite(pill) && v.price_per_pill !== null && v.price_per_pill !== ""
-            ? pill : null;
-      var original = Number.isFinite(box) && v.price_per_box !== null && v.price_per_box !== ""
-        ? box : null;
-      return { current: current, original: original };
-    }).filter(function (x) { return x.current !== null && x.current >= 0; });
+          // Prefer the offer price when available, otherwise show the box price,
+          // then the per-pill price. These are the fields exposed by the backend.
+          var priced = list
+            .map(function (v) {
+              var offer = Number(v.offer_price);
+              var box = Number(v.price_per_box);
+              var pill = Number(v.price_per_pill);
+              var current =
+                Number.isFinite(offer) &&
+                v.offer_price !== null &&
+                v.offer_price !== ""
+                  ? offer
+                  : Number.isFinite(box) &&
+                      v.price_per_box !== null &&
+                      v.price_per_box !== ""
+                    ? box
+                    : Number.isFinite(pill) &&
+                        v.price_per_pill !== null &&
+                        v.price_per_pill !== ""
+                      ? pill
+                      : null;
+              var original =
+                Number.isFinite(box) &&
+                v.price_per_box !== null &&
+                v.price_per_box !== ""
+                  ? box
+                  : null;
+              return { current: current, original: original };
+            })
+            .filter(function (x) {
+              return x.current !== null && x.current >= 0;
+            });
 
-    if (!priced.length) return { current: null, original: null };
-    priced.sort(function (a, b) { return a.current - b.current; });
-    var chosen = priced[0];
-    return {
-      current: chosen.current,
-      original: chosen.original !== null && chosen.original > chosen.current ? chosen.original : null
-    };
-  }
+          if (!priced.length) return { current: null, original: null };
+          priced.sort(function (a, b) {
+            return a.current - b.current;
+          });
+          var chosen = priced[0];
+          return {
+            current: chosen.current,
+            original:
+              chosen.original !== null && chosen.original > chosen.current
+                ? chosen.original
+                : null,
+          };
+        }
 
-  function fallbackArt(name) {
-    return '<svg viewBox="0 0 200 220" role="img" aria-label="' + esc(name) + '">' +
-      '<ellipse cx="100" cy="202" rx="50" ry="7" fill="#000" opacity=".08"/>' +
-      '<rect x="48" y="35" width="104" height="155" rx="8" fill="var(--accent-soft)" stroke="var(--line)" stroke-width="2"/>' +
-      '<rect x="61" y="65" width="78" height="82" rx="5" fill="var(--surface)"/>' +
-      '<rect x="72" y="82" width="56" height="7" rx="3" fill="var(--accent)"/>' +
-      '<rect x="72" y="98" width="42" height="4" rx="2" fill="var(--muted)" opacity=".5"/>' +
-      '<rect x="72" y="109" width="48" height="4" rx="2" fill="var(--muted)" opacity=".5"/>' +
-      '<path d="M95 120h10v10h10v10h-10v10H95v-10H85v-10h10Z" fill="var(--accent)"/>' +
-      '</svg>';
-  }
+        function fallbackArt(name) {
+          return (
+            '<svg viewBox="0 0 200 220" role="img" aria-label="' +
+            esc(name) +
+            '">' +
+            '<ellipse cx="100" cy="202" rx="50" ry="7" fill="#000" opacity=".08"/>' +
+            '<rect x="48" y="35" width="104" height="155" rx="8" fill="var(--accent-soft)" stroke="var(--line)" stroke-width="2"/>' +
+            '<rect x="61" y="65" width="78" height="82" rx="5" fill="var(--surface)"/>' +
+            '<rect x="72" y="82" width="56" height="7" rx="3" fill="var(--accent)"/>' +
+            '<rect x="72" y="98" width="42" height="4" rx="2" fill="var(--muted)" opacity=".5"/>' +
+            '<rect x="72" y="109" width="48" height="4" rx="2" fill="var(--muted)" opacity=".5"/>' +
+            '<path d="M95 120h10v10h10v10h-10v10H95v-10H85v-10h10Z" fill="var(--accent)"/>' +
+            "</svg>"
+          );
+        }
 
-  function card(p, i) {
-    var image = productImage(p);
-    var title = p.product_name || "Unnamed product";
-    var stock = p.stocks == 1 ? "Choose Variant" : "Out of Stock";
-    var linkIdforStock = p.stocks == 1 ? "medicinePage.html?product_ID="+p.product_id : "";
-    var visual = image
-      ? '<a href="'+esc(linkIdforStock)+'"><img class="product-image" src="' + esc(image) + '" alt="' + esc(title) + '" loading="lazy"></a>'
-      : fallbackArt(title);
+        function card(p, i) {
+          var image = productImage(p);
+          var title = p.product_name || "Unnamed product";
+          var stock = p.stocks == 1 ? "Choose Variant" : "Out of Stock";
+          var linkIdforStock =
+            p.stocks == 1 ? "medicinePage.html?product_ID=" + p.product_id : "";
+          var visual = image
+            ? '<a href="' +
+              esc(linkIdforStock) +
+              '"><img class="product-image" src="' +
+              esc(image) +
+              '" alt="' +
+              esc(title) +
+              '" loading="lazy"></a>'
+            : fallbackArt(title);
 
-    return '<article class="card" style="--i:' + i + '" data-id="' + esc(p.product_id) + '">' +
-      '<div class="thumb">' + visual + '</div>' +
-      '<h3>' + esc(title) + '</h3>' +
-      '<button class="add" type="button" data-product-id="' + esc(p.product_id) + '">' +
-      '<svg class="i"><use href="#i-cart"/></svg><span>'+esc(stock)+'</span></button></article>';
-  }
+          return (
+            '<article class="card" style="--i:' +
+            i +
+            '" data-id="' +
+            esc(p.product_id) +
+            '">' +
+            '<div class="thumb">' +
+            visual +
+            "</div>" +
+            "<h3>" +
+            esc(title) +
+            "</h3>" +
+            '<button class="add" type="button" data-product-id="' +
+            esc(p.product_id) +
+            '">' +
+            '<svg class="i"><use href="#i-cart"/></svg><span>' +
+            esc(stock) +
+            "</span></button></article>"
+          );
+        }
 
-  function renderGrid(elementId, list) {
-    var el = $(elementId);
-    if (!el) return;
-    if (!list.length) {
-      el.innerHTML = '<p class="empty">No products were found in categories 1 or 11.</p>';
-      return;
-    }
-    el.innerHTML = list.map(card).join("");
-    el.querySelectorAll(".product-image").forEach(function (img) {
-      img.addEventListener("error", function () {
-        var wrap = img.parentElement;
-        if (wrap) wrap.innerHTML = fallbackArt(img.alt || "Product");
-      }, { once: true });
-    });
-  }
+        function renderGrid(elementId, list) {
+          var el = $(elementId);
+          if (!el) return;
+          if (!list.length) {
+            el.innerHTML =
+              '<p class="empty">No products were found in categories 1 or 11.</p>';
+            return;
+          }
+          el.innerHTML = list.map(card).join("");
+          el.querySelectorAll(".product-image").forEach(function (img) {
+            img.addEventListener(
+              "error",
+              function () {
+                var wrap = img.parentElement;
+                if (wrap) wrap.innerHTML = fallbackArt(img.alt || "Product");
+              },
+              { once: true },
+            );
+          });
+        }
 
-  function drawCatalog() {
-    var tabs = $("tabs");
-    if (tabs) {
-      tabs.innerHTML = '<button type="button" data-c="All" aria-pressed="' + (cat === "All") + '">All (' + products.length + ')</button>';
-    }
-    var q = query.toLowerCase();
-    var result = products.filter(function (p) {
-      var name = String(p.product_name || "").toLowerCase();
-      var details = String(p.packaging || p.packaging_details || "").toLowerCase();
-      return (cat === "All" || String(p.category_id) === cat) && (!q || (name + " " + details).indexOf(q) > -1);
-    });
-    renderGrid("grid-all", result);
-    if ($("cat-count")) $("cat-count").textContent = result.length + (result.length === 1 ? " product" : " products");
-  }
+        function drawCatalog() {
+          var tabs = $("tabs");
+          if (tabs) {
+            tabs.innerHTML =
+              '<button type="button" data-c="All" aria-pressed="' +
+              (cat === "All") +
+              '">All (' +
+              products.length +
+              ")</button>";
+          }
+          var q = query.toLowerCase();
+          var result = products.filter(function (p) {
+            var name = String(p.product_name || "").toLowerCase();
+            var details = String(
+              p.packaging || p.packaging_details || "",
+            ).toLowerCase();
+            return (
+              (cat === "All" || String(p.category_id) === cat) &&
+              (!q || (name + " " + details).indexOf(q) > -1)
+            );
+          });
+          renderGrid("grid-all", result);
+          if ($("cat-count"))
+            $("cat-count").textContent =
+              result.length + (result.length === 1 ? " product" : " products");
+        }
 
-  function setCatalog(on, scroll) {
-    open = on;
-    $("catalog-wrap").classList.toggle("open", on);
-    $("catalog").inert = !on;
-    $("cta-btn").setAttribute("aria-expanded", on);
-    $("cta-label").textContent = on ? "Show Fewer Products" : "View All Products";
-    if (on) {
-      drawCatalog();
-      if (scroll) setTimeout(function () {
-        $("catalog-wrap").scrollIntoView({ behavior: "smooth", block: "start" });
-        window.scrollBy({ top: -80, behavior: "smooth" });
-      }, 120);
-    } else if (scroll) {
-      $("cta-btn").scrollIntoView({ behavior: "smooth", block: "center" });
-    }
-  }
+        function setCatalog(on, scroll) {
+          open = on;
+          $("catalog-wrap").classList.toggle("open", on);
+          $("catalog").inert = !on;
+          $("cta-btn").setAttribute("aria-expanded", on);
+          $("cta-label").textContent = on
+            ? "Show Fewer Products"
+            : "View All Products";
+          if (on) {
+            drawCatalog();
+            if (scroll)
+              setTimeout(function () {
+                $("catalog-wrap").scrollIntoView({
+                  behavior: "smooth",
+                  block: "start",
+                });
+                window.scrollBy({ top: -80, behavior: "smooth" });
+              }, 120);
+          } else if (scroll) {
+            $("cta-btn").scrollIntoView({
+              behavior: "smooth",
+              block: "center",
+            });
+          }
+        }
 
-  async function loadCartCount() {
-    var badge = $("cartn");
-    if (!badge) return;
-    try {
-      var response = await fetch(API_BASE + "/api/cart/count", {
-        method: "GET",
-        credentials: "include",
-        headers: { "Accept": "application/json" }
-      });
-      if (!response.ok) throw new Error("Cart count request failed (" + response.status + ")");
-      var data = await response.json();
-      if (data && data.success) badge.textContent = String(Number(data.count) || 0);
-    } catch (error) {
-      console.error("Unable to load cart count:", error);
-      // Leave the badge at its existing value; do not show a fake count.
-    }
-  }
+        async function loadCartCount() {
+          var badge = $("cartn");
+          if (!badge) return;
+          try {
+            var response = await fetch(API_BASE + "/api/cart/count", {
+              method: "GET",
+              credentials: "include",
+              headers: { Accept: "application/json" },
+            });
+            if (!response.ok)
+              throw new Error(
+                "Cart count request failed (" + response.status + ")",
+              );
+            var data = await response.json();
+            if (data && data.success)
+              badge.textContent = String(Number(data.count) || 0);
+          } catch (error) {
+            console.error("Unable to load cart count:", error);
+            // Leave the badge at its existing value; do not show a fake count.
+          }
+        }
 
-  async function loadProducts() {
-    $("grid-feat").innerHTML = '<p class="empty">Loading products…</p>';
-    try {
-      var responses = await Promise.all([
-        fetch(API_BASE + "/products?categoryID=1", {
-          credentials: "include",
-          headers: { "Accept": "application/json" }
-        })
-      ]);
-      if (!responses[0].ok) throw new Error("Category 1 products request failed (" + responses[0].status + ")");
-      
+        async function loadProducts() {
+          $("grid-feat").innerHTML = '<p class="empty">Loading products…</p>';
+          try {
+            var responses = await Promise.all([
+              fetch(API_BASE + "/products?categoryID=1", {
+                credentials: "include",
+                headers: { Accept: "application/json" },
+              }),
+            ]);
+            if (!responses[0].ok)
+              throw new Error(
+                "Category 1 products request failed (" +
+                  responses[0].status +
+                  ")",
+              );
 
-      var category1Data = await responses[0].json();
-      var category1 = Array.isArray(category1Data) ? category1Data : [];
-      // Keep category 1 first, followed by category 11, without duplicate product IDs.
-      var seen = {};
-      products = category1.filter(function (p) {
-        var id = String(p.product_id);
-        if (seen[id]) return false;
-        seen[id] = true;
-        return true;
-      });
-      category1.sort((a, b) => ([11].indexOf(Number(a.product_id)) === -1 ? 999999 : [11].indexOf(Number(a.product_id))) - ([11].indexOf(Number(b.product_id)) === -1 ? 999999 : [11].indexOf(Number(b.product_id))));
-      // Both sections include category 1 products first, followed by category 11 products.
-      var featured = category1.slice(0, 8);
-      renderGrid("grid-feat", featured);
-      document.querySelectorAll("#grid-feat .card").forEach(function (c, i) {
-        c.classList.add("reveal");
-        c.style.animationDelay = ((i % 4) * 70) + "ms";
-      });
-      if (open) drawCatalog();
-      refreshSuggestions();
-    } catch (error) {
-      console.error("Unable to load Category 1 and 11 products:", error);
-      var message = '<p class="empty">Products could not be loaded. Please refresh the page and try again.</p>';
-      $("grid-feat").innerHTML = message;
-      $("grid-all").innerHTML = message;
-      if ($("cat-count")) $("cat-count").textContent = "";
-    }
-  }
+            var category1Data = await responses[0].json();
+            var category1 = Array.isArray(category1Data) ? category1Data : [];
+            // Keep category 1 first, followed by category 11, without duplicate product IDs.
+            var seen = {};
+            products = category1.filter(function (p) {
+              var id = String(p.product_id);
+              if (seen[id]) return false;
+              seen[id] = true;
+              return true;
+            });
+            category1.sort(
+              (a, b) =>
+                ([11].indexOf(Number(a.product_id)) === -1
+                  ? 999999
+                  : [11].indexOf(Number(a.product_id))) -
+                ([11].indexOf(Number(b.product_id)) === -1
+                  ? 999999
+                  : [11].indexOf(Number(b.product_id))),
+            );
+            // Both sections include category 1 products first, followed by category 11 products.
+            var featured = category1.slice(0, 8);
+            renderGrid("grid-feat", featured);
+            document
+              .querySelectorAll("#grid-feat .card")
+              .forEach(function (c, i) {
+                c.classList.add("reveal");
+                c.style.animationDelay = (i % 4) * 70 + "ms";
+              });
+            if (open) drawCatalog();
+            refreshSuggestions();
+          } catch (error) {
+            console.error("Unable to load Category 1 and 11 products:", error);
+            var message =
+              '<p class="empty">Products could not be loaded. Please refresh the page and try again.</p>';
+            $("grid-feat").innerHTML = message;
+            $("grid-all").innerHTML = message;
+            if ($("cat-count")) $("cat-count").textContent = "";
+          }
+        }
 
-  $("cta-btn").addEventListener("click", function () { setCatalog(!open, true); });
-  document.addEventListener("click", function (e) {
-    var viewAll_category1 = e.target.closest("[data-go-products_category1]");
-    var viewAll_category11 = e.target.closest("[data-go-products_category11]");
-    if (viewAll_category1) {
-      e.preventDefault();
-      window.location.href = "productPage.html?categories_ID=1";
-    }
-    if (viewAll_category11) {
-      e.preventDefault();
-      window.location.href = "productPage.html?categories_ID=11";
-    }
+        $("cta-btn").addEventListener("click", function () {
+          setCatalog(!open, true);
+        });
+        document.addEventListener("click", function (e) {
+          var viewAll_category1 = e.target.closest(
+            "[data-go-products_category1]",
+          );
+          var viewAll_category11 = e.target.closest(
+            "[data-go-products_category11]",
+          );
+          if (viewAll_category1) {
+            e.preventDefault();
+            window.location.href = "productPage.html?categories_ID=1";
+          }
+          if (viewAll_category11) {
+            e.preventDefault();
+            window.location.href = "productPage.html?categories_ID=11";
+          }
+        });
+        document.addEventListener("click", function (e) {
+          var target = e.target.closest("[data-open-catalog]");
+          if (target) {
+            e.preventDefault();
+            setCatalog(true, true);
+          }
+        });
+        $("tabs").addEventListener("click", function (e) {
+          var button = e.target.closest("button");
+          if (!button) return;
+          cat = button.dataset.c || "All";
+          drawCatalog();
+        });
+        /* ---------- Search: suggestions on click, normal catalog search while typing ---------- */
+        var searchBox = $("q");
+        var searchWrap = $("top-search");
+        var sugPanel = $("ss-panel");
+        var RECENT_KEY = "np_recent_searches";
+        var MAX_RECENT = 5;
+        var MAX_SUGGEST = 16;
+        var sugIndex = -1;
 
-  });
-  document.addEventListener("click", function (e) {
-    var target = e.target.closest("[data-open-catalog]");
-    if (target) {
-      e.preventDefault();
-      setCatalog(true, true);
-    }
-  });
-  $("tabs").addEventListener("click", function (e) {
-    var button = e.target.closest("button");
-    if (!button) return;
-    cat = button.dataset.c || "All";
-    drawCatalog();
-  });
-  /* ---------- Search: suggestions on click, normal catalog search while typing ---------- */
-  var searchBox = $("q");
-  var searchWrap = $("top-search");
-  var sugPanel = $("ss-panel");
-  var RECENT_KEY = "np_recent_searches";
-  var MAX_RECENT = 5;
-  var MAX_SUGGEST = 16;
-  var sugIndex = -1;
+        function readRecent() {
+          try {
+            var list = JSON.parse(localStorage.getItem(RECENT_KEY) || "[]");
+            return Array.isArray(list)
+              ? list
+                  .filter(function (t) {
+                    return typeof t === "string" && t;
+                  })
+                  .slice(0, MAX_RECENT)
+              : [];
+          } catch (err) {
+            return [];
+          }
+        }
+        function saveRecent(term) {
+          term = String(term || "").trim();
+          if (term.length < 2) return;
+          var list = readRecent().filter(function (t) {
+            return t.toLowerCase() !== term.toLowerCase();
+          });
+          list.unshift(term);
+          try {
+            localStorage.setItem(
+              RECENT_KEY,
+              JSON.stringify(list.slice(0, MAX_RECENT)),
+            );
+          } catch (err) {}
+        }
+        function clearRecent() {
+          try {
+            localStorage.removeItem(RECENT_KEY);
+          } catch (err) {}
+        }
 
-  function readRecent() {
-    try {
-      var list = JSON.parse(localStorage.getItem(RECENT_KEY) || "[]");
-      return Array.isArray(list)
-        ? list.filter(function (t) { return typeof t === "string" && t; }).slice(0, MAX_RECENT)
-        : [];
-    } catch (err) { return []; }
-  }
-  function saveRecent(term) {
-    term = String(term || "").trim();
-    if (term.length < 2) return;
-    var list = readRecent().filter(function (t) { return t.toLowerCase() !== term.toLowerCase(); });
-    list.unshift(term);
-    try { localStorage.setItem(RECENT_KEY, JSON.stringify(list.slice(0, MAX_RECENT))); } catch (err) {}
-  }
-  function clearRecent() {
-    try { localStorage.removeItem(RECENT_KEY); } catch (err) {}
-  }
+        var CLOCK_ICON =
+          '<svg class="ss-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>';
+        var PLUS_ICON =
+          '<svg class="ss-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
 
-  var CLOCK_ICON = '<svg class="ss-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>';
-  var PLUS_ICON = '<svg class="ss-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
+        function renderSuggestions() {
+          var recent = readRecent();
+          var picks = products.slice(0, MAX_SUGGEST);
+          var n = 0;
+          var html = "";
+          if (recent.length) {
+            html +=
+              '<div class="ss-head"><span>Recent searches</span><button type="button" class="ss-clear" data-ss-clear>Clear</button></div>';
+            html += recent
+              .map(function (t) {
+                return (
+                  '<button type="button" class="ss-item" role="option" id="ss-opt-' +
+                  n++ +
+                  '" data-term="' +
+                  esc(t) +
+                  '">' +
+                  '<span class="ss-thumb">' +
+                  CLOCK_ICON +
+                  '</span><span class="ss-text">' +
+                  esc(t) +
+                  "</span></button>"
+                );
+              })
+              .join("");
+          }
+          if (picks.length) {
+            html +=
+              '<div class="ss-head"><span>Suggested products</span></div>';
+            html += picks
+              .map(function (p) {
+                var name = p.product_name || "Unnamed product";
+                var img = productImage(p);
+                var thumb = img
+                  ? '<img src="' + esc(img) + '" alt="" loading="lazy">'
+                  : PLUS_ICON;
+                return (
+                  '<a href="medicinePage.html?product_ID=' +
+                  p.product_id +
+                  '"><button type="button" class="ss-item" role="option" id="ss-opt-' +
+                  n++ +
+                  '" data-term="' +
+                  esc(name) +
+                  '">' +
+                  '<span class="ss-thumb">' +
+                  thumb +
+                  '</span><span class="ss-text">' +
+                  esc(name) +
+                  "</span></button></a>"
+                );
+              })
+              .join("");
+          }
+          sugPanel.innerHTML = html;
+          sugIndex = -1;
+          searchBox.removeAttribute("aria-activedescendant");
+          return html !== "";
+        }
 
-  function renderSuggestions() {
-    var recent = readRecent();
-    var picks = products.slice(0, MAX_SUGGEST);
-    var n = 0;
-    var html = "";
-    if (recent.length) {
-      html += '<div class="ss-head"><span>Recent searches</span><button type="button" class="ss-clear" data-ss-clear>Clear</button></div>';
-      html += recent.map(function (t) {
-        return '<button type="button" class="ss-item" role="option" id="ss-opt-' + (n++) + '" data-term="' + esc(t) + '">' +
-          '<span class="ss-thumb">' + CLOCK_ICON + '</span><span class="ss-text">' + esc(t) + '</span></button>';
-      }).join("");
-    }
-    if (picks.length) {
-      html += '<div class="ss-head"><span>Suggested products</span></div>';
-      html += picks.map(function (p) {
-        var name = p.product_name || "Unnamed product";
-        var img = productImage(p);
-        var thumb = img ? '<img src="' + esc(img) + '" alt="" loading="lazy">' : PLUS_ICON;
-        return '<a href="medicinePage.html?product_ID='+p.product_id+'"><button type="button" class="ss-item" role="option" id="ss-opt-' + (n++) + '" data-term="' + esc(name) + '">' +
-          '<span class="ss-thumb">' + thumb + '</span><span class="ss-text">' + esc(name) + '</span></button></a>';
-      }).join("");
-    }
-    sugPanel.innerHTML = html;
-    sugIndex = -1;
-    searchBox.removeAttribute("aria-activedescendant");
-    return html !== "";
-  }
+        function hideSuggestions() {
+          sugPanel.hidden = true;
+          sugIndex = -1;
+          searchBox.setAttribute("aria-expanded", "false");
+          searchBox.removeAttribute("aria-activedescendant");
+        }
 
-  function hideSuggestions() {
-    sugPanel.hidden = true;
-    sugIndex = -1;
-    searchBox.setAttribute("aria-expanded", "false");
-    searchBox.removeAttribute("aria-activedescendant");
-  }
+        function showSuggestions() {
+          // Suggestions are only for an empty box; once there is text, normal search takes over.
+          if (searchBox.value.trim()) {
+            hideSuggestions();
+            return;
+          }
+          if (!renderSuggestions()) {
+            hideSuggestions();
+            return;
+          }
+          sugPanel.hidden = false;
+          searchBox.setAttribute("aria-expanded", "true");
+        }
 
-  function showSuggestions() {
-    // Suggestions are only for an empty box; once there is text, normal search takes over.
-    if (searchBox.value.trim()) { hideSuggestions(); return; }
-    if (!renderSuggestions()) { hideSuggestions(); return; }
-    sugPanel.hidden = false;
-    searchBox.setAttribute("aria-expanded", "true");
-  }
+        function refreshSuggestions() {
+          if (!sugPanel.hidden) showSuggestions();
+        }
 
-  function refreshSuggestions() {
-    if (!sugPanel.hidden) showSuggestions();
-  }
+        function setActive(i) {
+          var items = sugPanel.querySelectorAll(".ss-item");
+          if (!items.length) return;
+          if (i < 0) i = items.length - 1;
+          if (i >= items.length) i = 0;
+          items.forEach(function (el, k) {
+            el.classList.toggle("active", k === i);
+          });
+          sugIndex = i;
+          searchBox.setAttribute("aria-activedescendant", items[i].id);
+          items[i].scrollIntoView({ block: "nearest" });
+        }
 
-  function setActive(i) {
-    var items = sugPanel.querySelectorAll(".ss-item");
-    if (!items.length) return;
-    if (i < 0) i = items.length - 1;
-    if (i >= items.length) i = 0;
-    items.forEach(function (el, k) { el.classList.toggle("active", k === i); });
-    sugIndex = i;
-    searchBox.setAttribute("aria-activedescendant", items[i].id);
-    items[i].scrollIntoView({ block: "nearest" });
-  }
+        // Original behaviour: filter the catalog and open it if needed.
+        function onQueryChange() {
+          query = searchBox.value.trim();
+          if (query) $("catalog").scrollIntoView({ behavior: "smooth" });
+          if (query && !open) setCatalog(true, true);
+          else if (open) drawCatalog();
+        }
 
-  // Original behaviour: filter the catalog and open it if needed.
-  function onQueryChange() {
-    query = searchBox.value.trim();
-    if (query) $("catalog").scrollIntoView({ behavior: "smooth" });
-    if (query && !open) setCatalog(true, true);
-    else if (open) drawCatalog();
-  }
+        function pickTerm(term) {
+          searchBox.value = term;
+          saveRecent(term);
+          hideSuggestions();
+          onQueryChange();
+          searchBox.blur(); // closes the mobile keyboard so the results are visible
+        }
 
-  function pickTerm(term) {
-    searchBox.value = term;
-    saveRecent(term);
-    hideSuggestions();
-    onQueryChange();
-    searchBox.blur(); // closes the mobile keyboard so the results are visible
-  }
+        searchBox.addEventListener("focus", showSuggestions);
+        searchBox.addEventListener("click", showSuggestions);
 
-  searchBox.addEventListener("focus", showSuggestions);
-  searchBox.addEventListener("click", showSuggestions);
+        searchBox.addEventListener("input", function () {
+          onQueryChange();
+          if (searchBox.value.trim()) hideSuggestions();
+          else showSuggestions();
+        });
 
-  searchBox.addEventListener("input", function () {
-    onQueryChange();
-    if (searchBox.value.trim()) hideSuggestions(); else showSuggestions();
-  });
+        searchBox.addEventListener("keydown", function (e) {
+          var isOpen = !sugPanel.hidden;
+          if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+            if (!isOpen) {
+              showSuggestions();
+              if (sugPanel.hidden) return;
+            }
+            e.preventDefault();
+            setActive(sugIndex + (e.key === "ArrowDown" ? 1 : -1));
+          } else if (e.key === "Escape" && isOpen) {
+            e.preventDefault();
+            hideSuggestions();
+          } else if (e.key === "Enter") {
+            var active = isOpen
+              ? sugPanel.querySelector(".ss-item.active")
+              : null;
+            if (active) {
+              e.preventDefault();
+              pickTerm(active.dataset.term);
+            } else if (searchBox.value.trim()) {
+              saveRecent(searchBox.value);
+              hideSuggestions();
+              searchBox.blur();
+            }
+          }
+        });
 
-  searchBox.addEventListener("keydown", function (e) {
-    var isOpen = !sugPanel.hidden;
-    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
-      if (!isOpen) { showSuggestions(); if (sugPanel.hidden) return; }
-      e.preventDefault();
-      setActive(sugIndex + (e.key === "ArrowDown" ? 1 : -1));
-    } else if (e.key === "Escape" && isOpen) {
-      e.preventDefault();
-      hideSuggestions();
-    } else if (e.key === "Enter") {
-      var active = isOpen ? sugPanel.querySelector(".ss-item.active") : null;
-      if (active) {
-        e.preventDefault();
-        pickTerm(active.dataset.term);
-      } else if (searchBox.value.trim()) {
-        saveRecent(searchBox.value);
-        hideSuggestions();
-        searchBox.blur();
-      }
-    }
-  });
+        // Keep focus in the input while clicking inside the dropdown (prevents it closing before the click lands).
+        sugPanel.addEventListener("mousedown", function (e) {
+          e.preventDefault();
+        });
+        sugPanel.addEventListener("click", function (e) {
+          if (e.target.closest("[data-ss-clear]")) {
+            clearRecent();
+            showSuggestions();
+            return;
+          }
+          var item = e.target.closest(".ss-item");
+          if (item) pickTerm(item.dataset.term);
+        });
+        sugPanel.addEventListener(
+          "error",
+          function (e) {
+            if (e.target && e.target.tagName === "IMG")
+              e.target.style.visibility = "hidden";
+          },
+          true,
+        );
 
-  // Keep focus in the input while clicking inside the dropdown (prevents it closing before the click lands).
-  sugPanel.addEventListener("mousedown", function (e) { e.preventDefault(); });
-  sugPanel.addEventListener("click", function (e) {
-    if (e.target.closest("[data-ss-clear]")) {
-      clearRecent();
-      showSuggestions();
-      return;
-    }
-    var item = e.target.closest(".ss-item");
-    if (item) pickTerm(item.dataset.term);
-  });
-  sugPanel.addEventListener("error", function (e) {
-    if (e.target && e.target.tagName === "IMG") e.target.style.visibility = "hidden";
-  }, true);
+        searchWrap.addEventListener("focusout", function (e) {
+          if (!searchWrap.contains(e.relatedTarget)) hideSuggestions();
+        });
+        document.addEventListener("click", function (e) {
+          // composedPath() is captured at dispatch time, so it still works after the clicked node was re-rendered.
+          var path = e.composedPath ? e.composedPath() : [];
+          var inside = path.length
+            ? path.indexOf(searchWrap) > -1
+            : searchWrap.contains(e.target);
+          if (!inside) hideSuggestions();
+        });
 
-  searchWrap.addEventListener("focusout", function (e) {
-    if (!searchWrap.contains(e.relatedTarget)) hideSuggestions();
-  });
-  document.addEventListener("click", function (e) {
-    // composedPath() is captured at dispatch time, so it still works after the clicked node was re-rendered.
-    var path = e.composedPath ? e.composedPath() : [];
-    var inside = path.length ? path.indexOf(searchWrap) > -1 : searchWrap.contains(e.target);
-    if (!inside) hideSuggestions();
-  });
+        document.addEventListener("click", function (e) {
+          var add = e.target.closest(".add");
+          if (add) {
+            var productId = add.dataset.productId;
+            if (!productId) return;
+            // Variant selection happens on medicinePage.html; do not add to cart here.
+            window.location.href =
+              "medicinePage.html?product_ID=" + encodeURIComponent(productId);
+            return;
+          }
 
-  document.addEventListener("click", function (e) {
-    var add = e.target.closest(".add");
-    if (add) {
-      var productId = add.dataset.productId;
-      if (!productId) return;
-      // Variant selection happens on medicinePage.html; do not add to cart here.
-      window.location.href = "medicinePage.html?product_ID=" + encodeURIComponent(productId);
-      return;
-    }
+          var wish = e.target.closest(".wish");
+          if (wish) {
+            wish.setAttribute(
+              "aria-pressed",
+              wish.getAttribute("aria-pressed") === "true" ? "false" : "true",
+            );
+          }
+        });
 
-    var wish = e.target.closest(".wish");
-    if (wish) {
-      wish.setAttribute("aria-pressed", wish.getAttribute("aria-pressed") === "true" ? "false" : "true");
-    }
-  });
+        var bar = $("top-bar");
+        function onScroll() {
+          bar.classList.toggle("scrolled", window.scrollY > 8);
+        }
+        window.addEventListener("scroll", onScroll, { passive: true });
+        onScroll();
 
-  var bar = $("top-bar");
-  function onScroll() { bar.classList.toggle("scrolled", window.scrollY > 8); }
-  window.addEventListener("scroll", onScroll, { passive: true });
-  onScroll();
-
-
-  loadProducts();
-  loadCartCount();
-})();
-</script>
-<script src="./assets/js/account-nav.js"></script>
-
-</body></html>
+        loadProducts();
+        loadCartCount();
+      })();
+    </script>
+    <script src="./assets/js/account-nav.js"></script>
+  </body>
+</html>
